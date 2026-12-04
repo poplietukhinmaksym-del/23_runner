@@ -1,0 +1,6257 @@
+{
+  "botName": "MajorityEnsembleBot",
+  "mode": "Benchmark",
+  "seed": 2026,
+  "totalTicks": 222,
+  "distance": 222,
+  "score": 892,
+  "coinsCollected": 36,
+  "timeoutsCount": 1,
+  "deathReason": "Hit chest-level obstacle at (Center, Height.Mid). Required Duck or Jump, but was Running.",
+  "ticks": [
+    {
+      "tick": 0,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 1,
+      "distance": 0,
+      "responseTimeUs": 40610,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 1,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 2,
+      "distance": 1,
+      "responseTimeUs": 2133,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 2,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 3,
+      "distance": 2,
+      "responseTimeUs": 1214,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 3,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "Jump",
+      "alive": true,
+      "score": 4,
+      "distance": 3,
+      "responseTimeUs": 1167,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 4,
+      "lane": "Center",
+      "stance": "Jumping",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 5,
+      "distance": 4,
+      "responseTimeUs": 818,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 5,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 6,
+      "distance": 5,
+      "responseTimeUs": 843,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 6,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "Jump",
+      "alive": true,
+      "score": 7,
+      "distance": 6,
+      "responseTimeUs": 1299,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        }
+      }
+    },
+    {
+      "tick": 7,
+      "lane": "Center",
+      "stance": "Jumping",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 18,
+      "distance": 7,
+      "responseTimeUs": 702,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": {"Coin": 10}
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 8,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "Jump",
+      "alive": true,
+      "score": 19,
+      "distance": 8,
+      "responseTimeUs": 646,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 9,
+      "lane": "Center",
+      "stance": "Jumping",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 20,
+      "distance": 9,
+      "responseTimeUs": 709,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Obstacle",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Obstacle",
+          "Mid": {"Coin": 30},
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 10,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "MoveRight",
+      "alive": true,
+      "score": 21,
+      "distance": 10,
+      "responseTimeUs": 638,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 11,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 32,
+      "distance": 11,
+      "responseTimeUs": 579,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": {"Coin": 10},
+          "High": "Obstacle"
+        }
+      }
+    },
+    {
+      "tick": 12,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 33,
+      "distance": 12,
+      "responseTimeUs": 605,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 13,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "Jump",
+      "alive": true,
+      "score": 34,
+      "distance": 13,
+      "responseTimeUs": 576,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 14,
+      "lane": "Right",
+      "stance": "Jumping",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 35,
+      "distance": 14,
+      "responseTimeUs": 539,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": {"Coin": 30}
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 15,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "MoveLeft",
+      "alive": true,
+      "score": 36,
+      "distance": 15,
+      "responseTimeUs": 571,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": {"Coin": 30}
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 16,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 57,
+      "distance": 16,
+      "responseTimeUs": 948,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": {"Coin": 20},
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 17,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "Jump",
+      "alive": true,
+      "score": 58,
+      "distance": 17,
+      "responseTimeUs": 497,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": {"Coin": 30}
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 18,
+      "lane": "Center",
+      "stance": "Jumping",
+      "action": "Duck",
+      "alive": true,
+      "score": 59,
+      "distance": 18,
+      "responseTimeUs": 532,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 19,
+      "lane": "Center",
+      "stance": "Ducking",
+      "action": "Duck",
+      "alive": true,
+      "score": 60,
+      "distance": 19,
+      "responseTimeUs": 575,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": {"Coin": 10}
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 20,
+      "lane": "Center",
+      "stance": "Ducking",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 61,
+      "distance": 20,
+      "responseTimeUs": 417,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 21,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "Jump",
+      "alive": true,
+      "score": 62,
+      "distance": 21,
+      "responseTimeUs": 399,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 22,
+      "lane": "Center",
+      "stance": "Jumping",
+      "action": "MoveLeft",
+      "alive": true,
+      "score": 63,
+      "distance": 22,
+      "responseTimeUs": 448,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 23,
+      "lane": "Left",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 84,
+      "distance": 23,
+      "responseTimeUs": 349,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": {"Coin": 20},
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 24,
+      "lane": "Left",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 85,
+      "distance": 24,
+      "responseTimeUs": 363,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 25,
+      "lane": "Left",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 86,
+      "distance": 25,
+      "responseTimeUs": 346,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 26,
+      "lane": "Left",
+      "stance": "Running",
+      "action": "Jump",
+      "alive": true,
+      "score": 87,
+      "distance": 26,
+      "responseTimeUs": 334,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        }
+      }
+    },
+    {
+      "tick": 27,
+      "lane": "Left",
+      "stance": "Jumping",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 88,
+      "distance": 27,
+      "responseTimeUs": 387,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 28,
+      "lane": "Left",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 89,
+      "distance": 28,
+      "responseTimeUs": 321,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 29,
+      "lane": "Left",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 90,
+      "distance": 29,
+      "responseTimeUs": 341,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": {"Coin": 20}
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 30,
+      "lane": "Left",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 91,
+      "distance": 30,
+      "responseTimeUs": 390,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 31,
+      "lane": "Left",
+      "stance": "Running",
+      "action": "Duck",
+      "alive": true,
+      "score": 92,
+      "distance": 31,
+      "responseTimeUs": 356,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 32,
+      "lane": "Left",
+      "stance": "Ducking",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 93,
+      "distance": 32,
+      "responseTimeUs": 388,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 33,
+      "lane": "Left",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 94,
+      "distance": 33,
+      "responseTimeUs": 316,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": {"Coin": 10}
+        }
+      }
+    },
+    {
+      "tick": 34,
+      "lane": "Left",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 95,
+      "distance": 34,
+      "responseTimeUs": 300,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": {"Coin": 20},
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 35,
+      "lane": "Left",
+      "stance": "Running",
+      "action": "MoveRight",
+      "alive": true,
+      "score": 96,
+      "distance": 35,
+      "responseTimeUs": 314,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        }
+      }
+    },
+    {
+      "tick": 36,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "Jump",
+      "alive": true,
+      "score": 117,
+      "distance": 36,
+      "responseTimeUs": 318,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": {"Coin": 20},
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 37,
+      "lane": "Center",
+      "stance": "Jumping",
+      "action": "Duck",
+      "alive": true,
+      "score": 148,
+      "distance": 37,
+      "responseTimeUs": 357,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": {"Coin": 30}
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 38,
+      "lane": "Center",
+      "stance": "Ducking",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 149,
+      "distance": 38,
+      "responseTimeUs": 306,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 39,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 170,
+      "distance": 39,
+      "responseTimeUs": 702,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": {"Coin": 20},
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 40,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 171,
+      "distance": 40,
+      "responseTimeUs": 335,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 41,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 172,
+      "distance": 41,
+      "responseTimeUs": 468,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 42,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 173,
+      "distance": 42,
+      "responseTimeUs": 528,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 43,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 174,
+      "distance": 43,
+      "responseTimeUs": 297,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 44,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 175,
+      "distance": 44,
+      "responseTimeUs": 257,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 45,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 176,
+      "distance": 45,
+      "responseTimeUs": 260,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 46,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "MoveLeft",
+      "alive": true,
+      "score": 177,
+      "distance": 46,
+      "responseTimeUs": 305,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 47,
+      "lane": "Left",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 208,
+      "distance": 47,
+      "responseTimeUs": 282,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": {"Coin": 30},
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 48,
+      "lane": "Left",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 209,
+      "distance": 48,
+      "responseTimeUs": 400,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": {"Coin": 20},
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 49,
+      "lane": "Left",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 210,
+      "distance": 49,
+      "responseTimeUs": 591,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 50,
+      "lane": "Left",
+      "stance": "Running",
+      "action": "Jump",
+      "alive": true,
+      "score": 211,
+      "distance": 50,
+      "responseTimeUs": 272,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": {"Coin": 20},
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 51,
+      "lane": "Left",
+      "stance": "Jumping",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 212,
+      "distance": 51,
+      "responseTimeUs": 239,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": {"Coin": 20},
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 52,
+      "lane": "Left",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 213,
+      "distance": 52,
+      "responseTimeUs": 345,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 53,
+      "lane": "Left",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 214,
+      "distance": 53,
+      "responseTimeUs": 279,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        }
+      }
+    },
+    {
+      "tick": 54,
+      "lane": "Left",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 215,
+      "distance": 54,
+      "responseTimeUs": 399,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": {"Coin": 30}
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 55,
+      "lane": "Left",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 216,
+      "distance": 55,
+      "responseTimeUs": 441,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 56,
+      "lane": "Left",
+      "stance": "Running",
+      "action": "MoveRight",
+      "alive": true,
+      "score": 217,
+      "distance": 56,
+      "responseTimeUs": 272,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 57,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 238,
+      "distance": 57,
+      "responseTimeUs": 250,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": {"Coin": 20},
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Obstacle"
+        }
+      }
+    },
+    {
+      "tick": 58,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "Duck",
+      "alive": true,
+      "score": 239,
+      "distance": 58,
+      "responseTimeUs": 248,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 59,
+      "lane": "Center",
+      "stance": "Ducking",
+      "action": "Jump",
+      "alive": true,
+      "score": 240,
+      "distance": 59,
+      "responseTimeUs": 230,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 60,
+      "lane": "Center",
+      "stance": "Jumping",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 241,
+      "distance": 60,
+      "responseTimeUs": 254,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 61,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 242,
+      "distance": 61,
+      "responseTimeUs": 210,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        }
+      }
+    },
+    {
+      "tick": 62,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "Jump",
+      "alive": true,
+      "score": 243,
+      "distance": 62,
+      "responseTimeUs": 244,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 63,
+      "lane": "Center",
+      "stance": "Jumping",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 244,
+      "distance": 63,
+      "responseTimeUs": 296,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 64,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 245,
+      "distance": 64,
+      "responseTimeUs": 247,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 65,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "Jump",
+      "alive": true,
+      "score": 246,
+      "distance": 65,
+      "responseTimeUs": 293,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": {"Coin": 10}
+        }
+      }
+    },
+    {
+      "tick": 66,
+      "lane": "Center",
+      "stance": "Jumping",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 267,
+      "distance": 66,
+      "responseTimeUs": 244,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": {"Coin": 20}
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 67,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 268,
+      "distance": 67,
+      "responseTimeUs": 247,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 68,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 269,
+      "distance": 68,
+      "responseTimeUs": 241,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        }
+      }
+    },
+    {
+      "tick": 69,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "Jump",
+      "alive": true,
+      "score": 270,
+      "distance": 69,
+      "responseTimeUs": 288,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": {"Coin": 30}
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        }
+      }
+    },
+    {
+      "tick": 70,
+      "lane": "Center",
+      "stance": "Jumping",
+      "action": "Jump",
+      "alive": true,
+      "score": 291,
+      "distance": 70,
+      "responseTimeUs": 284,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": {"Coin": 20}
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 71,
+      "lane": "Center",
+      "stance": "Jumping",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 302,
+      "distance": 71,
+      "responseTimeUs": 220,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": {"Coin": 10}
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 72,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 303,
+      "distance": 72,
+      "responseTimeUs": 207,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 73,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 304,
+      "distance": 73,
+      "responseTimeUs": 227,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 74,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "MoveRight",
+      "alive": true,
+      "score": 305,
+      "distance": 74,
+      "responseTimeUs": 253,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Obstacle",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 75,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "Duck",
+      "alive": true,
+      "score": 326,
+      "distance": 75,
+      "responseTimeUs": 262,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": {"Coin": 20},
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 76,
+      "lane": "Right",
+      "stance": "Ducking",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 327,
+      "distance": 76,
+      "responseTimeUs": 252,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 77,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 328,
+      "distance": 77,
+      "responseTimeUs": 277,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 78,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "Jump",
+      "alive": true,
+      "score": 329,
+      "distance": 78,
+      "responseTimeUs": 298,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": {"Coin": 30},
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 79,
+      "lane": "Right",
+      "stance": "Jumping",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 330,
+      "distance": 79,
+      "responseTimeUs": 230,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 80,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 331,
+      "distance": 80,
+      "responseTimeUs": 257,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        }
+      }
+    },
+    {
+      "tick": 81,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "MoveLeft",
+      "alive": true,
+      "score": 342,
+      "distance": 81,
+      "responseTimeUs": 256,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": {"Coin": 10},
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 82,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "MoveRight",
+      "alive": true,
+      "score": 363,
+      "distance": 82,
+      "responseTimeUs": 249,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": {"Coin": 20},
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 83,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 394,
+      "distance": 83,
+      "responseTimeUs": 195,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": {"Coin": 30},
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 84,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 395,
+      "distance": 84,
+      "responseTimeUs": 284,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 85,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 406,
+      "distance": 85,
+      "responseTimeUs": 227,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": {"Coin": 10},
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 86,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "Duck",
+      "alive": true,
+      "score": 407,
+      "distance": 86,
+      "responseTimeUs": 184,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 87,
+      "lane": "Right",
+      "stance": "Ducking",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 408,
+      "distance": 87,
+      "responseTimeUs": 183,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 88,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "Duck",
+      "alive": true,
+      "score": 409,
+      "distance": 88,
+      "responseTimeUs": 234,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 89,
+      "lane": "Right",
+      "stance": "Ducking",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 410,
+      "distance": 89,
+      "responseTimeUs": 197,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": {"Coin": 30}
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 90,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 411,
+      "distance": 90,
+      "responseTimeUs": 257,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 91,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 412,
+      "distance": 91,
+      "responseTimeUs": 189,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 92,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 413,
+      "distance": 92,
+      "responseTimeUs": 241,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        }
+      }
+    },
+    {
+      "tick": 93,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "Duck",
+      "alive": true,
+      "score": 414,
+      "distance": 93,
+      "responseTimeUs": 240,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 94,
+      "lane": "Right",
+      "stance": "Ducking",
+      "action": "Duck",
+      "alive": true,
+      "score": 415,
+      "distance": 94,
+      "responseTimeUs": 232,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 95,
+      "lane": "Right",
+      "stance": "Ducking",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 416,
+      "distance": 95,
+      "responseTimeUs": 198,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 96,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 417,
+      "distance": 96,
+      "responseTimeUs": 178,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 97,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 418,
+      "distance": 97,
+      "responseTimeUs": 202,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 98,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "Jump",
+      "alive": true,
+      "score": 419,
+      "distance": 98,
+      "responseTimeUs": 204,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Obstacle",
+          "Mid": {"Coin": 10},
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 99,
+      "lane": "Right",
+      "stance": "Jumping",
+      "action": "Duck",
+      "alive": true,
+      "score": 420,
+      "distance": 99,
+      "responseTimeUs": 193,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Obstacle",
+          "Mid": {"Coin": 20},
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 100,
+      "lane": "Right",
+      "stance": "Ducking",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 421,
+      "distance": 100,
+      "responseTimeUs": 175,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 101,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 422,
+      "distance": 101,
+      "responseTimeUs": 189,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 102,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 423,
+      "distance": 102,
+      "responseTimeUs": 202,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 103,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 424,
+      "distance": 103,
+      "responseTimeUs": 191,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": {"Coin": 10},
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 104,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 425,
+      "distance": 104,
+      "responseTimeUs": 509,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Obstacle",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 105,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "Jump",
+      "alive": true,
+      "score": 426,
+      "distance": 105,
+      "responseTimeUs": 243,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 106,
+      "lane": "Right",
+      "stance": "Jumping",
+      "action": "Duck",
+      "alive": true,
+      "score": 427,
+      "distance": 106,
+      "responseTimeUs": 200,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": {"Coin": 20},
+          "Mid": "Obstacle",
+          "High": "Obstacle"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 107,
+      "lane": "Right",
+      "stance": "Ducking",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 428,
+      "distance": 107,
+      "responseTimeUs": 188,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 108,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 429,
+      "distance": 108,
+      "responseTimeUs": 181,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 109,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 440,
+      "distance": 109,
+      "responseTimeUs": 179,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": {"Coin": 10},
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 110,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 441,
+      "distance": 110,
+      "responseTimeUs": 179,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        }
+      }
+    },
+    {
+      "tick": 111,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 442,
+      "distance": 111,
+      "responseTimeUs": 164,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 112,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 443,
+      "distance": 112,
+      "responseTimeUs": 161,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": {"Coin": 30}
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        }
+      }
+    },
+    {
+      "tick": 113,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 444,
+      "distance": 113,
+      "responseTimeUs": 237,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 114,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 445,
+      "distance": 114,
+      "responseTimeUs": 169,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 115,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "Jump",
+      "alive": true,
+      "score": 446,
+      "distance": 115,
+      "responseTimeUs": 202,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        }
+      }
+    },
+    {
+      "tick": 116,
+      "lane": "Right",
+      "stance": "Jumping",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 447,
+      "distance": 116,
+      "responseTimeUs": 368,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": {"Coin": 30}
+        },
+        "Center": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 117,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "Jump",
+      "alive": true,
+      "score": 448,
+      "distance": 117,
+      "responseTimeUs": 232,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        }
+      }
+    },
+    {
+      "tick": 118,
+      "lane": "Right",
+      "stance": "Jumping",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 449,
+      "distance": 118,
+      "responseTimeUs": 283,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": {"Coin": 30},
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 119,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 450,
+      "distance": 119,
+      "responseTimeUs": 352,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Obstacle"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 120,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "MoveLeft",
+      "alive": true,
+      "score": 451,
+      "distance": 120,
+      "responseTimeUs": 302,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 121,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "Jump",
+      "alive": true,
+      "score": 482,
+      "distance": 121,
+      "responseTimeUs": 250,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": {"Coin": 30},
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        }
+      }
+    },
+    {
+      "tick": 122,
+      "lane": "Center",
+      "stance": "Jumping",
+      "action": "MoveRight",
+      "alive": true,
+      "score": 483,
+      "distance": 122,
+      "responseTimeUs": 237,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 123,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "MoveLeft",
+      "alive": true,
+      "score": 494,
+      "distance": 123,
+      "responseTimeUs": 251,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": {"Coin": 10},
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 124,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 525,
+      "distance": 124,
+      "responseTimeUs": 210,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": {"Coin": 30},
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 125,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 526,
+      "distance": 125,
+      "responseTimeUs": 238,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 126,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 527,
+      "distance": 126,
+      "responseTimeUs": 231,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 127,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "Jump",
+      "alive": true,
+      "score": 528,
+      "distance": 127,
+      "responseTimeUs": 219,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 128,
+      "lane": "Center",
+      "stance": "Jumping",
+      "action": "Jump",
+      "alive": true,
+      "score": 529,
+      "distance": 128,
+      "responseTimeUs": 245,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Center": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 129,
+      "lane": "Center",
+      "stance": "Jumping",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 550,
+      "distance": 129,
+      "responseTimeUs": 263,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Obstacle",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": {"Coin": 20}
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 130,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "Jump",
+      "alive": true,
+      "score": 551,
+      "distance": 130,
+      "responseTimeUs": 166,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 131,
+      "lane": "Center",
+      "stance": "Jumping",
+      "action": "Duck",
+      "alive": true,
+      "score": 552,
+      "distance": 131,
+      "responseTimeUs": 215,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Obstacle",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 132,
+      "lane": "Center",
+      "stance": "Ducking",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 553,
+      "distance": 132,
+      "responseTimeUs": 177,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 133,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 554,
+      "distance": 133,
+      "responseTimeUs": 197,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        }
+      }
+    },
+    {
+      "tick": 134,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "Duck",
+      "alive": true,
+      "score": 555,
+      "distance": 134,
+      "responseTimeUs": 231,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 135,
+      "lane": "Center",
+      "stance": "Ducking",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 556,
+      "distance": 135,
+      "responseTimeUs": 197,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 136,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 557,
+      "distance": 136,
+      "responseTimeUs": 218,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 137,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 558,
+      "distance": 137,
+      "responseTimeUs": 184,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 138,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "MoveLeft",
+      "alive": true,
+      "score": 559,
+      "distance": 138,
+      "responseTimeUs": 187,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 139,
+      "lane": "Left",
+      "stance": "Running",
+      "action": "Jump",
+      "alive": true,
+      "score": 580,
+      "distance": 139,
+      "responseTimeUs": 196,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": {"Coin": 20},
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Obstacle"
+        }
+      }
+    },
+    {
+      "tick": 140,
+      "lane": "Left",
+      "stance": "Jumping",
+      "action": "Duck",
+      "alive": true,
+      "score": 581,
+      "distance": 140,
+      "responseTimeUs": 197,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 141,
+      "lane": "Left",
+      "stance": "Ducking",
+      "action": "Duck",
+      "alive": true,
+      "score": 582,
+      "distance": 141,
+      "responseTimeUs": 205,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 142,
+      "lane": "Left",
+      "stance": "Ducking",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 583,
+      "distance": 142,
+      "responseTimeUs": 213,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 143,
+      "lane": "Left",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 584,
+      "distance": 143,
+      "responseTimeUs": 262,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 144,
+      "lane": "Left",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 585,
+      "distance": 144,
+      "responseTimeUs": 393,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 145,
+      "lane": "Left",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 586,
+      "distance": 145,
+      "responseTimeUs": 347,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": {"Coin": 30}
+        }
+      }
+    },
+    {
+      "tick": 146,
+      "lane": "Left",
+      "stance": "Running",
+      "action": "Duck",
+      "alive": true,
+      "score": 587,
+      "distance": 146,
+      "responseTimeUs": 289,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 147,
+      "lane": "Left",
+      "stance": "Ducking",
+      "action": "Jump",
+      "alive": true,
+      "score": 588,
+      "distance": 147,
+      "responseTimeUs": 382,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 148,
+      "lane": "Left",
+      "stance": "Jumping",
+      "action": "MoveRight",
+      "alive": true,
+      "score": 589,
+      "distance": 148,
+      "responseTimeUs": 234,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 149,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 610,
+      "distance": 149,
+      "responseTimeUs": 197,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": {"Coin": 20},
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 150,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "Jump",
+      "alive": true,
+      "score": 611,
+      "distance": 150,
+      "responseTimeUs": 183,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 151,
+      "lane": "Center",
+      "stance": "Jumping",
+      "action": "MoveRight",
+      "alive": true,
+      "score": 612,
+      "distance": 151,
+      "responseTimeUs": 147,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Obstacle",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        }
+      }
+    },
+    {
+      "tick": 152,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "Jump",
+      "alive": true,
+      "score": 643,
+      "distance": 152,
+      "responseTimeUs": 181,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": {"Coin": 30},
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 153,
+      "lane": "Right",
+      "stance": "Jumping",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 644,
+      "distance": 153,
+      "responseTimeUs": 206,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 154,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "Jump",
+      "alive": true,
+      "score": 645,
+      "distance": 154,
+      "responseTimeUs": 179,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 155,
+      "lane": "Right",
+      "stance": "Jumping",
+      "action": "Jump",
+      "alive": true,
+      "score": 646,
+      "distance": 155,
+      "responseTimeUs": 225,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 156,
+      "lane": "Right",
+      "stance": "Jumping",
+      "action": "Duck",
+      "alive": true,
+      "score": 647,
+      "distance": 156,
+      "responseTimeUs": 190,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 157,
+      "lane": "Right",
+      "stance": "Ducking",
+      "action": "MoveLeft",
+      "alive": true,
+      "score": 648,
+      "distance": 157,
+      "responseTimeUs": 209,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 158,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "MoveRight",
+      "alive": true,
+      "score": 659,
+      "distance": 158,
+      "responseTimeUs": 166,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": {"Coin": 10},
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 159,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 660,
+      "distance": 159,
+      "responseTimeUs": 145,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Obstacle"
+        },
+        "Center": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 160,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 661,
+      "distance": 160,
+      "responseTimeUs": 181,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 161,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 662,
+      "distance": 161,
+      "responseTimeUs": 192,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 162,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 663,
+      "distance": 162,
+      "responseTimeUs": 165,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": {"Coin": 20}
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 163,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 664,
+      "distance": 163,
+      "responseTimeUs": 174,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 164,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 665,
+      "distance": 164,
+      "responseTimeUs": 142,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": {"Coin": 10}
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 165,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 666,
+      "distance": 165,
+      "responseTimeUs": 246,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        }
+      }
+    },
+    {
+      "tick": 166,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 667,
+      "distance": 166,
+      "responseTimeUs": 162,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 167,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 668,
+      "distance": 167,
+      "responseTimeUs": 202,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 168,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "Jump",
+      "alive": true,
+      "score": 669,
+      "distance": 168,
+      "responseTimeUs": 179,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 169,
+      "lane": "Right",
+      "stance": "Jumping",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 690,
+      "distance": 169,
+      "responseTimeUs": 252,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": {"Coin": 20}
+        }
+      }
+    },
+    {
+      "tick": 170,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 701,
+      "distance": 170,
+      "responseTimeUs": 230,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": {"Coin": 10},
+          "High": "Obstacle"
+        }
+      }
+    },
+    {
+      "tick": 171,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 702,
+      "distance": 171,
+      "responseTimeUs": 190,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 172,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "Duck",
+      "alive": true,
+      "score": 703,
+      "distance": 172,
+      "responseTimeUs": 259,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 173,
+      "lane": "Right",
+      "stance": "Ducking",
+      "action": "Jump",
+      "alive": true,
+      "score": 704,
+      "distance": 173,
+      "responseTimeUs": 228,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": {"Coin": 20},
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 174,
+      "lane": "Right",
+      "stance": "Jumping",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 705,
+      "distance": 174,
+      "responseTimeUs": 204,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 175,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 706,
+      "distance": 175,
+      "responseTimeUs": 235,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 176,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 707,
+      "distance": 176,
+      "responseTimeUs": 409,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": {"Coin": 30}
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 177,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "Jump",
+      "alive": true,
+      "score": 708,
+      "distance": 177,
+      "responseTimeUs": 192,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 178,
+      "lane": "Right",
+      "stance": "Jumping",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 709,
+      "distance": 178,
+      "responseTimeUs": 952,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": {"Coin": 10}
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 179,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 710,
+      "distance": 179,
+      "responseTimeUs": 213,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": {"Coin": 10}
+        }
+      }
+    },
+    {
+      "tick": 180,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 711,
+      "distance": 180,
+      "responseTimeUs": 166,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": {"Coin": 20}
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 181,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 712,
+      "distance": 181,
+      "responseTimeUs": 167,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 182,
+      "lane": "Right",
+      "stance": "Running",
+      "action": "Jump",
+      "alive": true,
+      "score": 713,
+      "distance": 182,
+      "responseTimeUs": 161,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        }
+      }
+    },
+    {
+      "tick": 183,
+      "lane": "Right",
+      "stance": "Jumping",
+      "action": "MoveLeft",
+      "alive": true,
+      "score": 714,
+      "distance": 183,
+      "responseTimeUs": 192,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 184,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 745,
+      "distance": 184,
+      "responseTimeUs": 181,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": {"Coin": 30},
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 185,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "Duck",
+      "alive": true,
+      "score": 746,
+      "distance": 185,
+      "responseTimeUs": 171,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 186,
+      "lane": "Center",
+      "stance": "Ducking",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 747,
+      "distance": 186,
+      "responseTimeUs": 177,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 187,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 748,
+      "distance": 187,
+      "responseTimeUs": 223,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 188,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "Duck",
+      "alive": true,
+      "score": 749,
+      "distance": 188,
+      "responseTimeUs": 206,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 189,
+      "lane": "Center",
+      "stance": "Ducking",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 750,
+      "distance": 189,
+      "responseTimeUs": 174,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 190,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 761,
+      "distance": 190,
+      "responseTimeUs": 139,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Center": {
+          "Low": {"Coin": 10},
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 191,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 762,
+      "distance": 191,
+      "responseTimeUs": 147,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 192,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "Jump",
+      "alive": true,
+      "score": 763,
+      "distance": 192,
+      "responseTimeUs": 133,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 193,
+      "lane": "Center",
+      "stance": "Jumping",
+      "action": "Jump",
+      "alive": true,
+      "score": 764,
+      "distance": 193,
+      "responseTimeUs": 223,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 194,
+      "lane": "Center",
+      "stance": "Jumping",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 765,
+      "distance": 194,
+      "responseTimeUs": 154,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 195,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 766,
+      "distance": 195,
+      "responseTimeUs": 162,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 196,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 767,
+      "distance": 196,
+      "responseTimeUs": 191,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 197,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 768,
+      "distance": 197,
+      "responseTimeUs": 123,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 198,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 779,
+      "distance": 198,
+      "responseTimeUs": 171,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": {"Coin": 10},
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        }
+      }
+    },
+    {
+      "tick": 199,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "Jump",
+      "alive": true,
+      "score": 780,
+      "distance": 199,
+      "responseTimeUs": 148,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 200,
+      "lane": "Center",
+      "stance": "Jumping",
+      "action": "Jump",
+      "alive": true,
+      "score": 791,
+      "distance": 200,
+      "responseTimeUs": 146,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": {"Coin": 10}
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        }
+      }
+    },
+    {
+      "tick": 201,
+      "lane": "Center",
+      "stance": "Jumping",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 792,
+      "distance": 201,
+      "responseTimeUs": 131,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Obstacle"
+        },
+        "Center": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 202,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 793,
+      "distance": 202,
+      "responseTimeUs": 143,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 203,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "Jump",
+      "alive": true,
+      "score": 794,
+      "distance": 203,
+      "responseTimeUs": 156,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        }
+      }
+    },
+    {
+      "tick": 204,
+      "lane": "Center",
+      "stance": "Jumping",
+      "action": "Duck",
+      "alive": true,
+      "score": 795,
+      "distance": 204,
+      "responseTimeUs": 240,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 205,
+      "lane": "Center",
+      "stance": "Ducking",
+      "action": "MoveLeft",
+      "alive": true,
+      "score": 796,
+      "distance": 205,
+      "responseTimeUs": 187,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 206,
+      "lane": "Left",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 807,
+      "distance": 206,
+      "responseTimeUs": 149,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": {"Coin": 10},
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 207,
+      "lane": "Left",
+      "stance": "Running",
+      "action": "Duck",
+      "alive": true,
+      "score": 808,
+      "distance": 207,
+      "responseTimeUs": 154,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        }
+      }
+    },
+    {
+      "tick": 208,
+      "lane": "Left",
+      "stance": "Ducking",
+      "action": "Jump",
+      "alive": true,
+      "score": 809,
+      "distance": 208,
+      "responseTimeUs": 158,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Obstacle"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 209,
+      "lane": "Left",
+      "stance": "Jumping",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 810,
+      "distance": 209,
+      "responseTimeUs": 151,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 210,
+      "lane": "Left",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 821,
+      "distance": 210,
+      "responseTimeUs": 136,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": {"Coin": 10},
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 211,
+      "lane": "Left",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 822,
+      "distance": 211,
+      "responseTimeUs": 161,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": {"Coin": 20}
+        }
+      }
+    },
+    {
+      "tick": 212,
+      "lane": "Left",
+      "stance": "Running",
+      "action": "MoveRight",
+      "alive": true,
+      "score": 823,
+      "distance": 212,
+      "responseTimeUs": 157,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 213,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 854,
+      "distance": 213,
+      "responseTimeUs": 154,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": {"Coin": 30},
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 214,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 855,
+      "distance": 214,
+      "responseTimeUs": 122,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 215,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 886,
+      "distance": 215,
+      "responseTimeUs": 145,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": {"Coin": 30},
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 216,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 887,
+      "distance": 216,
+      "responseTimeUs": 148,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 217,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 888,
+      "distance": 217,
+      "responseTimeUs": 204,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 218,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 889,
+      "distance": 218,
+      "responseTimeUs": 156,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 219,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "Jump",
+      "alive": true,
+      "score": 890,
+      "distance": 219,
+      "responseTimeUs": 144,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Obstacle"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 220,
+      "lane": "Center",
+      "stance": "Jumping",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 891,
+      "distance": 220,
+      "responseTimeUs": 207,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 221,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": true,
+      "score": 892,
+      "distance": 221,
+      "responseTimeUs": 2528,
+      "timedOut": true,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Obstacle",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    },
+    {
+      "tick": 222,
+      "lane": "Center",
+      "stance": "Running",
+      "action": "KeepRunning",
+      "alive": false,
+      "score": 892,
+      "distance": 222,
+      "responseTimeUs": 0,
+      "timedOut": false,
+      "slice": {
+        "Left": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        },
+        "Center": {
+          "Low": "Empty",
+          "Mid": "Obstacle",
+          "High": "Empty"
+        },
+        "Right": {
+          "Low": "Empty",
+          "Mid": "Empty",
+          "High": "Empty"
+        }
+      }
+    }
+  ]
+}

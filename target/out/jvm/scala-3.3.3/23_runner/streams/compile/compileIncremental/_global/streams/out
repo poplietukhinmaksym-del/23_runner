@@ -1,19 +1,61 @@
 [0m[[0m[0mdebug[0m] [0m[0m[zinc] IncrementalCompile -----------[0m
 [0m[[0m[0mdebug[0m] [0m[0mIncrementalCompile.incrementalCompile[0m
-[0m[[0m[0mdebug[0m] [0m[0mprevious = Stamps for: 0 products, 0 sources, 0 libraries[0m
-[0m[[0m[0mdebug[0m] [0m[0mcurrent source = HashSet(${BASE}/src/main/scala/runner/bots/MajorityBot.scala, ${BASE}/src/main/scala/runner/domain.scala, ${BASE}/src/main/scala/runner/bots/ReflexBot.scala, ${BASE}/src/main/scala/runner/Main.scala, ${BASE}/src/main/scala/runner/bots/GreedyBot.scala, ${BASE}/src/main/scala/runner/LevelGenerator.scala, ${BASE}/src/main/scala/runner/bots/StrategicBot.scala, ${BASE}/src/main/scala/runner/bots/CyberBot.scala, ${BASE}/src/main/scala/runner/bots/RandomBot.scala, ${BASE}/src/main/scala/runner/Engine.scala, ${BASE}/src/main/scala/runner/JsonExporter.scala)[0m
-[0m[[0m[0mdebug[0m] [0m[0m> initialChanges = InitialChanges(Changes(added = Set(${BASE}/src/main/scala/runner/bots/CyberBot.scala, ${BASE}/src/main/scala/runner/bots/MajorityBot.scala, ${BASE}/src/main/scala/runner/Main.scala, ${BASE}/src/main/scala/runner/bots/GreedyBot.scala, ${BASE}/src/main/scala/runner/JsonExporter.scala, ${BASE}/src/main/scala/runner/bots/StrategicBot.scala, ${BASE}/src/main/scala/runner/LevelGenerator.scala, ${BASE}/src/main/scala/runner/domain.scala, ${BASE}/src/main/scala/runner/bots/RandomBot.scala, ${BASE}/src/main/scala/runner/bots/ReflexBot.scala, ${BASE}/src/main/scala/runner/Engine.scala), removed = Set(), changed = Set(), unmodified = ...),Set(),Set(),API Changes: Set())[0m
-[0m[[0m[0mdebug[0m] [0m[0mFull compilation, no sources in previous analysis.[0m
-[0m[[0m[0mdebug[0m] [0m[0mall 11 sources are invalidated[0m
-[0m[[0m[0mdebug[0m] [0m[0mInitial set of included nodes: [0m
-[0m[[0m[0mdebug[0m] [0m[0mRecompiling all sources: number of invalidated sources > 50.0 percent of all sources[0m
+[0m[[0m[0mdebug[0m] [0m[0mprevious = Stamps for: 50 products, 11 sources, 2 libraries[0m
+[0m[[0m[0mdebug[0m] [0m[0mcurrent source = HashSet(${BASE}/src/main/scala/runner/bots/MajorityBot.scala, ${BASE}/src/main/scala/runner/domain.scala, ${BASE}/src/main/scala/runner/bots/ReflexBot.scala, ${BASE}/src/main/scala/runner/Main.scala, ${BASE}/src/main/scala/runner/bots/GreedyBot.scala, ${BASE}/src/main/scala/runner/bots/Physics.scala, ${BASE}/src/main/scala/runner/LevelGenerator.scala, ${BASE}/src/main/scala/runner/bots/StrategicBot.scala, ${BASE}/src/main/scala/runner/bots/CyberBot.scala, ${BASE}/src/main/scala/runner/bots/RandomBot.scala, ${BASE}/src/main/scala/runner/Engine.scala, ${BASE}/src/main/scala/runner/JsonExporter.scala)[0m
+[0m[[0m[0mdebug[0m] [0m[0m> initialChanges = InitialChanges(Changes(added = Set(${BASE}/src/main/scala/runner/bots/Physics.scala), removed = Set(), changed = Set(${BASE}/src/main/scala/runner/bots/MajorityBot.scala, ${BASE}/src/main/scala/runner/bots/GreedyBot.scala, ${BASE}/src/main/scala/runner/bots/StrategicBot.scala, ${BASE}/src/main/scala/runner/bots/ReflexBot.scala), unmodified = ...),Set(),Set(),API Changes: Set())[0m
+[0m[[0m[0mdebug[0m] [0m[0m[0m
+[0m[[0m[0mdebug[0m] [0m[0mInitial source changes:[0m
+[0m[[0m[0mdebug[0m] [0m[0m	removed: Set()[0m
+[0m[[0m[0mdebug[0m] [0m[0m	added: Set(${BASE}/src/main/scala/runner/bots/Physics.scala)[0m
+[0m[[0m[0mdebug[0m] [0m[0m	modified: Set(${BASE}/src/main/scala/runner/bots/MajorityBot.scala, ${BASE}/src/main/scala/runner/bots/GreedyBot.scala, ${BASE}/src/main/scala/runner/bots/StrategicBot.scala, ${BASE}/src/main/scala/runner/bots/ReflexBot.scala)[0m
+[0m[[0m[0mdebug[0m] [0m[0mInvalidated products: Set()[0m
+[0m[[0m[0mdebug[0m] [0m[0mExternal API changes: API Changes: Set()[0m
+[0m[[0m[0mdebug[0m] [0m[0mModified binary dependencies: Set()[0m
+[0m[[0m[0mdebug[0m] [0m[0mInitial directly invalidated classes: Set(runner.bots.MajorityBot, runner.bots.GreedyBot, runner.bots.StrategicBot, runner.bots.ReflexBot)[0m
+[0m[[0m[0mdebug[0m] [0m[0mSources indirectly invalidated by:[0m
+[0m[[0m[0mdebug[0m] [0m[0m	product: Set()[0m
+[0m[[0m[0mdebug[0m] [0m[0m	binary dep: Set()[0m
+[0m[[0m[0mdebug[0m] [0m[0m	external source: Set()[0m
+[0m[[0m[0mdebug[0m] [0m[0mAll initially invalidated classes: Set(runner.bots.MajorityBot, runner.bots.GreedyBot, runner.bots.StrategicBot, runner.bots.ReflexBot)[0m
+[0m[[0m[0mdebug[0m] [0m[0mAll initially invalidated sources:HashSet(${BASE}/src/main/scala/runner/bots/MajorityBot.scala, ${BASE}/src/main/scala/runner/bots/ReflexBot.scala, ${BASE}/src/main/scala/runner/bots/GreedyBot.scala, ${BASE}/src/main/scala/runner/bots/Physics.scala, ${BASE}/src/main/scala/runner/bots/StrategicBot.scala)[0m
+[0m[[0m[0mdebug[0m] [0m[0mInitial set of included nodes: runner.bots.MajorityBot, runner.bots.GreedyBot, runner.bots.StrategicBot, runner.bots.ReflexBot[0m
 [0m[[0m[0mdebug[0m] [0m[0mcompilation cycle 1[0m
-[0m[[0m[0minfo[0m] [0m[0mcompiling 11 Scala sources to D:\ScalaProject\functional_programming\23_runner\target\out\jvm\scala-3.3.3\23_runner\classes ...[0m
+[0m[[0m[0minfo[0m] [0m[0mcompiling 5 Scala sources to D:\ScalaProject\functional_programming\23_runner\target\out\jvm\scala-3.3.3\23_runner\classes ...[0m
 [0m[[0m[0mdebug[0m] [0m[0mReturning already retrieved and compiled bridge: C:\Users\Yulia\AppData\Local\Coursier\Cache\v1\https\repo1.maven.org\maven2\org\scala-lang\scala3-sbt-bridge\3.3.3\scala3-sbt-bridge-3.3.3.jar.[0m
-[0m[[0m[0mdebug[0m] [0m[0m[zinc] Running cached compiler c5e2706 for Scala Compiler version 3.3.3[0m
+[0m[[0m[0mdebug[0m] [0m[0m[zinc] Running cached compiler 58d48c88 for Scala Compiler version 3.3.3[0m
 [0m[[0m[0mdebug[0m] [0m[0m[zinc] The Scala compiler is invoked with:[0m
 [0m[[0m[0mdebug[0m] [0m[0m	-classpath[0m
 [0m[[0m[0mdebug[0m] [0m[0m	D:\ScalaProject\functional_programming\23_runner\target\out\jvm\scala-3.3.3\23_runner\classes;C:\Users\Yulia\AppData\Local\Coursier\Cache\v1\https\repo1.maven.org\maven2\org\scala-lang\scala3-library_3\3.3.3\scala3-library_3-3.3.3.jar;C:\Users\Yulia\AppData\Local\Coursier\Cache\v1\https\repo1.maven.org\maven2\org\scala-lang\scala-library\2.13.12\scala-library-2.13.12.jar[0m
-[0m[[0m[0mdebug[0m] [0m[0mScala compilation took 4.8827869 s[0m
+[0m[[0m[0mdebug[0m] [0m[0mScala compilation took 0.6672371 s[0m
 [0m[[0m[0mdebug[0m] [0m[0mdone compiling[0m
+[0m[[0m[0mdebug[0m] [0m[0mInvalidating (transitively) by inheritance from runner.bots.Physics...[0m
+[0m[[0m[0mdebug[0m] [0m[0mInitial set of included nodes: runner.bots.Physics[0m
+[0m[[0m[0mdebug[0m] [0m[0mInvalidated by transitive inheritance dependency: Set(runner.bots.Physics)[0m
+[0m[[0m[0mdebug[0m] [0m[0mThe following modified names cause invalidation of runner.bots.MajorityBot: [UsedName(Physics,[Default]), UsedName(isSafe,[Default]), UsedName(safeActions,[Default]), UsedName(==,[Default])][0m
+[0m[[0m[0mdebug[0m] [0m[0mThe following modified names cause invalidation of runner.bots.GreedyBot: [UsedName(Physics,[Default]), UsedName(safeActions,[Default]), UsedName(coinGain,[Default])][0m
+[0m[[0m[0mdebug[0m] [0m[0mThe following modified names cause invalidation of runner.bots.StrategicBot: [UsedName(nextLane,[Default]), UsedName(Physics,[Default]), UsedName(allLanes,[Default]), UsedName(safeActions,[Default]), UsedName(coinGain,[Default])][0m
+[0m[[0m[0mdebug[0m] [0m[0mThe following modified names cause invalidation of runner.bots.ReflexBot: [UsedName(Physics,[Default]), UsedName(safeActions,[Default])][0m
+[0m[[0m[0mdebug[0m] [0m[0mChange NamesChange(runner.bots.Physics,ModifiedNames(changes = UsedName(Object;init;,[Default]), UsedName(wait,[Default]), UsedName(##,[Default]), UsedName(notify,[Default]), UsedName(asInstanceOf,[Default]), UsedName(allActions,[Default]), UsedName(Physics,[Default]), UsedName(eq,[Default]), UsedName($isInstanceOf,[Default]), UsedName(==,[Default]), UsedName(clone,[Default]), UsedName(Physics;init;$,[Default]), UsedName(equals,[Default]), UsedName(coinGain,[Default]), UsedName(toString,[Default]), UsedName(isSafe,[Default]), UsedName(ne,[Default]), UsedName(nextLane,[Default]), UsedName(!=,[Default]), UsedName(isInstanceOf,[Default]), UsedName(safeActions,[Default]), UsedName(notifyAll,[Default]), UsedName(hashCode,[Default]), UsedName($asInstanceOf,[Default]), UsedName(synchronized,[Default]), UsedName(finalize,[Default]), UsedName(getClass,[Default]), UsedName(allLanes,[Default]))) invalidates 5 classes due to The runner.bots.Physics has the following regular definitions changed:[0m
+[0m[[0m[0mdebug[0m] [0m[0m	UsedName(Object;init;,[Default]), UsedName(wait,[Default]), UsedName(##,[Default]), UsedName(notify,[Default]), UsedName(asInstanceOf,[Default]), UsedName(allActions,[Default]), UsedName(Physics,[Default]), UsedName(eq,[Default]), UsedName($isInstanceOf,[Default]), UsedName(==,[Default]), UsedName(clone,[Default]), UsedName(Physics;init;$,[Default]), UsedName(equals,[Default]), UsedName(coinGain,[Default]), UsedName(toString,[Default]), UsedName(isSafe,[Default]), UsedName(ne,[Default]), UsedName(nextLane,[Default]), UsedName(!=,[Default]), UsedName(isInstanceOf,[Default]), UsedName(safeActions,[Default]), UsedName(notifyAll,[Default]), UsedName(hashCode,[Default]), UsedName($asInstanceOf,[Default]), UsedName(synchronized,[Default]), UsedName(finalize,[Default]), UsedName(getClass,[Default]), UsedName(allLanes,[Default]).[0m
+[0m[[0m[0mdebug[0m] [0m[0m  > by transitive inheritance: Set(runner.bots.Physics)[0m
+[0m[[0m[0mdebug[0m] [0m[0m  > [0m
+[0m[[0m[0mdebug[0m] [0m[0m  > by member reference: Set(runner.bots.MajorityBot, runner.bots.GreedyBot, runner.bots.StrategicBot, runner.bots.ReflexBot)[0m
+[0m[[0m[0mdebug[0m] [0m[0m  > [0m
+[0m[[0m[0mdebug[0m] [0m[0m        [0m
+[0m[[0m[0mdebug[0m] [0m[0mNew invalidations:[0m
+[0m[[0m[0mdebug[0m] [0m[0m	runner.bots.StrategicBot[0m
+[0m[[0m[0mdebug[0m] [0m[0m	runner.bots.ReflexBot[0m
+[0m[[0m[0mdebug[0m] [0m[0m	runner.bots.GreedyBot[0m
+[0m[[0m[0mdebug[0m] [0m[0m	runner.bots.MajorityBot[0m
+[0m[[0m[0mdebug[0m] [0m[0mInitial set of included nodes: runner.bots.StrategicBot, runner.bots.ReflexBot, runner.bots.GreedyBot, runner.bots.MajorityBot[0m
+[0m[[0m[0mdebug[0m] [0m[0mIncluding runner.bots.MajorityBot by runner.bots.StrategicBot[0m
+[0m[[0m[0mdebug[0m] [0m[0mIncluding runner.Main by runner.bots.MajorityBot[0m
+[0m[[0m[0mdebug[0m] [0m[0mPreviously invalidated, but (transitively) depend on new invalidations:[0m
+[0m[[0m[0mdebug[0m] [0m[0mFinal step, transitive dependencies:[0m
+[0m[[0m[0mdebug[0m] [0m[0m	HashSet(runner.bots.StrategicBot, runner.bots.ReflexBot, runner.bots.GreedyBot, runner.bots.MajorityBot)[0m
+[0m[[0m[0mdebug[0m] [0m[0mInitial set of included nodes: runner.bots.StrategicBot, runner.bots.ReflexBot, runner.bots.GreedyBot, runner.bots.MajorityBot, runner.bots.Physics[0m
+[0m[[0m[0mdebug[0m] [0m[0mIncluding runner.bots.MajorityBot by runner.bots.StrategicBot[0m
+[0m[[0m[0mdebug[0m] [0m[0mIncluding runner.Main by runner.bots.MajorityBot[0m
+[0m[[0m[0mdebug[0m] [0m[0mInvalidated macros due to upstream dependencies change: HashSet()[0m
+[0m[[0m[0mdebug[0m] [0m[0mNo classes were invalidated.[0m
 [0m[[0m[0mdebug[0m] [0m[0mwrote ${OUT}/jvm/scala-3.3.3/23_runner/classes[0m

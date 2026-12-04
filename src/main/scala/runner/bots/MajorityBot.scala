@@ -9,28 +9,26 @@ import runner.*
  * Якщо хоча б 2 боти проголосували за одну й ту саму дію — обирається вона.
  * Якщо голоси розділилися порівну (1:1:1) — обирається пріоритетна дія першого бота.
  */
+
 class MajorityBot(val bots: List[CyberBot]) extends CyberBot:
 
   def this(seed: Long = 2026L) = this(List(
-    new GreedyBot(seed + 101L),
     new ReflexBot(seed + 202L),
-    new StrategicBot(seed + 303L)
+    new StrategicBot(seed + 303L),
+    new GreedyBot(seed + 101L)
   ))
 
   override def name: String = "MajorityEnsembleBot"
 
   override def decide(observation: Observation): Action =
-    val votes = bots.map(_.decide(observation))
-
-    // Підрахунок голосів
-    val grouped = votes.groupBy(identity).view.mapValues(_.size).toMap
-
-    // Знаходимо дію з максимальною кількістю голосів
-    val (winnerAction, maxVotes) = grouped.maxBy(_._2)
-
-    if maxVotes >= 2 then
-      // Мажоритарна перемога (2:1 або 3:0)
-      winnerAction
-    else
-      // Нічия (1:1:1) — обираємо голос першого бота
-      votes.headOption.getOrElse(Action.KeepRunning)
+    observation.upcoming.headOption match
+      case None        => Action.KeepRunning
+      case Some(slice) =>
+        val lane = observation.hero.lane
+        val safeVotes = bots.map(_.decide(observation)).filter(Physics.isSafe(_, slice, lane))
+        if safeVotes.isEmpty then
+          Physics.safeActions(slice, lane).headOption.getOrElse(Action.KeepRunning)
+        else
+          val counts = safeVotes.groupBy(identity).view.mapValues(_.size).toMap
+          val best   = counts.values.max
+          safeVotes.find(counts(_) == best).getOrElse(Action.KeepRunning)

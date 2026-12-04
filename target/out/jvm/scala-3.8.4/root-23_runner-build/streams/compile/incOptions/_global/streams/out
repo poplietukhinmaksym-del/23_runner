@@ -1,5 +1,0 @@
-[0m[[0m[0mdebug[0m] [0m[0mCreated transactional ClassFileManager with tempDir = D:\ScalaProject\functional_programming\23_runner\target\out\jvm\scala-3.8.4\root-23_runner-build\classes.bak[0m
-[0m[[0m[0mdebug[0m] [0m[0mAbout to delete class files:[0m
-[0m[[0m[0mdebug[0m] [0m[0mWe backup class files:[0m
-[0m[[0m[0mdebug[0m] [0m[0mCreated transactional ClassFileManager with tempDir = D:\ScalaProject\functional_programming\23_runner\target\out\jvm\scala-3.8.4\root-23_runner-build\classes.bak[0m
-[0m[[0m[0mdebug[0m] [0m[0mRemoving the temporary directory used for backing up class files: D:\ScalaProject\functional_programming\23_runner\target\out\jvm\scala-3.8.4\root-23_runner-build\classes.bak[0m
